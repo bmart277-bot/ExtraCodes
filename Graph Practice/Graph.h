@@ -8,7 +8,8 @@ using namespace std;
 class Graph{
     public:
     Graph();
-    void DepthFirstSearch(Node*, Node*);
+    void DepthFirstSearch(Node*);
+    //void BreadthFirstSearch(Node*);
     void addNode(char);
     void addEdge(char, char);
     bool contains(char);

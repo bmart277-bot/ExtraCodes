@@ -56,15 +56,15 @@ void Graph::printGraph(){
     }
 }
 
-void Graph::DepthFirstSearch(Node* startVertex, Node* searchVertex){
+void Graph::DepthFirstSearch(Node* startVertex){
     stack<Node*> vertexStack;
     stack<Node*> visitedStack;
     vertexStack.push(startVertex);
-    int i = 0;
-
+    
     while(vertexStack.empty() == false){
         Node* currVertex = vertexStack.top();
         vertexStack.pop();
+        cout << "currVertex: " << currVertex->getAlphabet() << endl;
         
 
         bool containsCurr = false;
@@ -84,10 +84,7 @@ void Graph::DepthFirstSearch(Node* startVertex, Node* searchVertex){
                 vertexStack.push(currAdj);
             }
         }
-        ++i;
     }
-
-    cout << "Edges total: " << i-1 << "." << endl;
 }
 
 int Graph::getSize(){
